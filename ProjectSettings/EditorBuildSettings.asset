@@ -15,5 +15,6 @@ EditorBuildSettings:
     path: Assets/Photon/FusionMenu/FusionSampleMenu.unity
     guid: 74c3b330900a03442806ce69f1fe5955
   m_configObjects:
+    com.unity.input.settings: {fileID: 11400000, guid: ec3772ce8ffb1674485870cd34e88cfc, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
