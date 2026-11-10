@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 2218522891405661720}
   - component: {fileID: 7575828440915661046}
   - component: {fileID: -3773772346755811203}
+  - component: {fileID: 870396658019784419}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -138,6 +139,7 @@ MonoBehaviour:
   NetworkedBehaviours:
   - {fileID: 2218522891405661720}
   - {fileID: -3773772346755811203}
+  - {fileID: 870396658019784419}
   ForceRemoteRenderTimeframe: 0
 --- !u!114 &2218522891405661720
 MonoBehaviour:
@@ -220,3 +222,16 @@ MonoBehaviour:
   speed: 2
   JumpForce: 5
   GravityValue: -9.81
+  Camera: {fileID: 0}
+--- !u!114 &870396658019784419
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3997345194165291883}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0f2a0ff002079f46b900f6b3b1ea1bb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Push
