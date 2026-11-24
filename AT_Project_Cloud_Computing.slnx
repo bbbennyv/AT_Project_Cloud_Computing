@@ -4,6 +4,7 @@
   <Project Path="Fusion.Menu.csproj" />
   <Project Path="Photon.Realtime.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="ParrelSync.csproj" />
   <Project Path="Fusion.Menu.Editor.csproj" />
   <Project Path="Unity.Fusion.CodeGen.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
