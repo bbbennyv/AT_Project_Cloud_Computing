@@ -267,7 +267,7 @@ MonoBehaviour:
   bitrate: 30000
   sourceType: 1
   microphoneType: 1
-  audioClip: {fileID: 8300000, guid: 55dc541568a3f474fa9f84debd591ca4, type: 3}
+  audioClip: {fileID: 8300000, guid: 0211a32c7b2ab704cbea9d70bbdf8205, type: 3}
   loopAudioClip: 1
   recordingEnabled: 1
   audioSessionParameters:
