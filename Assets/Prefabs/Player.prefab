@@ -21,8 +21,10 @@ GameObject:
   - component: {fileID: -1820161808164785722}
   - component: {fileID: -6356391263429967118}
   - component: {fileID: -6053041722373103344}
-  - component: {fileID: 1791280478225034744}
-  - component: {fileID: 8619517969153935864}
+  - component: {fileID: 4590145220790481328}
+  - component: {fileID: 8202674666511566964}
+  - component: {fileID: 3933738437617921074}
+  - component: {fileID: 4217354238389253465}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -297,7 +299,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -412,7 +414,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6376dd7fc23b3764483a7349b58502e2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: PhotonVoice.Fusion::Photon.Voice.Fusion.VoiceNetworkObject
---- !u!114 &1791280478225034744
+--- !u!114 &4590145220790481328
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -421,12 +423,39 @@ MonoBehaviour:
   m_GameObject: {fileID: 3997345194165291883}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5c5540e5706089f47b204f25e9617148, type: 3}
+  m_Script: {fileID: 11500000, guid: 7db3c27621a341248a9ce40bb558b609, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VoiceOcculsionTarget
-  raycastPoint: {fileID: 6697662571072283804}
-  LP_filter: {fileID: 8619517969153935864}
---- !u!169 &8619517969153935864
+  m_EditorClassIdentifier: Assembly-CSharp::VoiceEffectManager
+--- !u!114 &8202674666511566964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3997345194165291883}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc94563c143c6534db3a982029cb5e02, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VolumeEffect
+  targetVolume: 0.5
+  transitionSpeed: 2
+--- !u!114 &3933738437617921074
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3997345194165291883}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95a049e89ee4f7c4bbaeba2060736f16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LowPassMuffleEffect
+  clearCutoff: 22000
+  muffledCutoff: 1200
+  transitionSpeed: 5000
+--- !u!169 &4217354238389253465
 AudioLowPassFilter:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

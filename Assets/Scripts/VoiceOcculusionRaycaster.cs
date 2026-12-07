@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class VoiceOcculusionRaycaster : MonoBehaviour
 {
-
     [Header("Listener")]
     [SerializeField] private Transform listenerPoint;
 
@@ -18,10 +17,9 @@ public class VoiceOcculusionRaycaster : MonoBehaviour
         {
             AudioListener listener = GetComponent<AudioListener>();
 
-            if (listener != null)
-                listenerPoint = listener.transform;
-            else
-                listenerPoint = transform;
+            listenerPoint = listener != null
+                ? listener.transform
+                : transform;
         }
     }
 
@@ -29,26 +27,25 @@ public class VoiceOcculusionRaycaster : MonoBehaviour
     {
         checkTimer += Time.deltaTime;
 
-        if(checkTimer >= checkInterval)
-        {
-            checkTimer = 0;
-            CheckNearbyVoices();
-        }
+        if (checkTimer < checkInterval)
+            return;
+
+        checkTimer = 0f;
+
+        CheckNearbyVoices();
     }
 
     private void CheckNearbyVoices()
     {
         Vector3 origin = listenerPoint.position;
 
-        foreach (VoiceOcculsionTarget target in VoiceOcculsionTarget.ActiveTargets)
+        foreach (VoiceEffectManager target in
+                 VoiceEffectManager.ActiveTargets)
         {
-            if (target == null)
+            if (target == null || target.transform == listenerPoint)
                 continue;
 
-            if (target.IsLocalPlayer)
-                continue;
-
-            Vector3 destination = target.raycastPoint.position;
+            Vector3 destination = target.transform.position;
             Vector3 direction = destination - origin;
 
             float distance = direction.magnitude;
@@ -58,20 +55,15 @@ public class VoiceOcculusionRaycaster : MonoBehaviour
 
             bool blocked = Physics.Raycast(
                 origin,
-                direction.normalized,
+                direction / distance,
                 distance,
                 occlusionLayer,
                 QueryTriggerInteraction.Ignore
             );
 
-            target.SetOcculded(blocked);
-
-            Debug.DrawLine(
-                origin,
-                destination,
-                blocked ? Color.red : Color.green,
-                checkInterval
-            );
+            target.SetEffect<LowPassMuffleEffect>(blocked);
+            target.SetEffect<VolumeEffect>(blocked);
+            
         }
     }
 }
