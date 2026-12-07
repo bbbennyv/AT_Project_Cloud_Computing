@@ -42,10 +42,10 @@ public class VoiceOcculusionRaycaster : MonoBehaviour
         foreach (VoiceEffectManager target in
                  VoiceEffectManager.ActiveTargets)
         {
-            if (target == null || target.transform == listenerPoint)
+            if (target == null || target.IsLocalPlayer)
                 continue;
 
-            Vector3 destination = target.transform.position;
+            Vector3 destination = target.VoicePoint.position;
             Vector3 direction = destination - origin;
 
             float distance = direction.magnitude;

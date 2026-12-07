@@ -8,7 +8,7 @@ public class LowPassMuffleEffect : VoiceEffect
     [SerializeField] private float muffledCutoff = 1200f;
 
     [Header("Transition")]
-    [SerializeField] private float transitionSpeed = 5000f;
+    [SerializeField] private float transitionSpeed = 30000f;
 
     private AudioLowPassFilter lowPassFilter;
     private float targetCutoff;

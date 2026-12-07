@@ -426,6 +426,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7db3c27621a341248a9ce40bb558b609, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VoiceEffectManager
+  voicePoint: {fileID: 6697662571072283804}
 --- !u!114 &8202674666511566964
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -454,7 +455,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LowPassMuffleEffect
   clearCutoff: 22000
   muffledCutoff: 1200
-  transitionSpeed: 5000
+  transitionSpeed: 15000
 --- !u!169 &4217354238389253465
 AudioLowPassFilter:
   m_ObjectHideFlags: 0
