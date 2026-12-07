@@ -1,7 +1,6 @@
 using UnityEngine;
 using UnityEngine.Audio;
 
-[RequireComponent(typeof(AudioSource))]
 public class VolumeEffect : VoiceEffect
 {
     [Header("Settings")]
