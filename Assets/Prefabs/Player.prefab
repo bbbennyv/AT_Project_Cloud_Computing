@@ -256,7 +256,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 91175dcc15224463780e01a8a98b1b60, type: 3}
   m_Name: 
   m_EditorClassIdentifier: PhotonVoice::Photon.Voice.Unity.Recorder
-  voiceDetection: 0
+  voiceDetection: 1
   voiceDetectionThreshold: 0.01
   voiceDetectionDelayMs: 500
   interestGroup: 0
@@ -269,10 +269,10 @@ MonoBehaviour:
   samplingRate: 24000
   frameDuration: 40000
   bitrate: 30000
-  sourceType: 1
+  sourceType: 0
   microphoneType: 1
   audioClip: {fileID: 8300000, guid: 0211a32c7b2ab704cbea9d70bbdf8205, type: 3}
-  loopAudioClip: 1
+  loopAudioClip: 0
   recordingEnabled: 1
   audioSessionParameters:
     Category: 4
@@ -455,7 +455,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LowPassMuffleEffect
   clearCutoff: 22000
   muffledCutoff: 1200
-  transitionSpeed: 15000
+  transitionSpeed: 22000
 --- !u!169 &4217354238389253465
 AudioLowPassFilter:
   m_ObjectHideFlags: 0
