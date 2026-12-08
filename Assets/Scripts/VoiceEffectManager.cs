@@ -1,3 +1,4 @@
+using FMODUnity;
 using Fusion;
 using System.Collections.Generic;
 using UnityEngine;
@@ -16,6 +17,9 @@ public class VoiceEffectManager : MonoBehaviour
     public Transform VoicePoint => voicePoint;
     public bool IsLocalPlayer =>
         networkObject != null && networkObject.HasStateAuthority;
+
+
+
 
     private void Awake()
     {
@@ -42,4 +46,5 @@ public class VoiceEffectManager : MonoBehaviour
                 effect.SetActive(active);
         }
     }
+
 }

@@ -20,10 +20,10 @@ GameObject:
   - component: {fileID: -1518696086155618140}
   - component: {fileID: -6053041722373103344}
   - component: {fileID: 4590145220790481328}
-  - component: {fileID: 8202674666511566964}
   - component: {fileID: 7005175769163068589}
   - component: {fileID: 9144227087498523013}
   - component: {fileID: -2773419255884499511}
+  - component: {fileID: 5719231417981290504}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -311,20 +311,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VoiceEffectManager
   voicePoint: {fileID: 6697662571072283804}
---- !u!114 &8202674666511566964
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3997345194165291883}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cc94563c143c6534db3a982029cb5e02, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VolumeEffect
-  targetVolume: 0.5
-  transitionSpeed: 2
 --- !u!114 &7005175769163068589
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -352,7 +338,12 @@ MonoBehaviour:
   TriggerOnce: 0
   Preload: 0
   NonRigidbodyVelocity: 0
-  Params: []
+  Params:
+  - Name: Occlusion
+    Value: 0
+    ID:
+      data1: 0
+      data2: 0
   OverrideAttenuation: 0
   OverrideMinDistance: 1
   OverrideMaxDistance: 20
@@ -479,3 +470,20 @@ MonoBehaviour:
       Data3: 57797809
       Data4: 1063529940
     Path: event:/RemoteVoice
+--- !u!114 &5719231417981290504
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3997345194165291883}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cff3ef9a414ae944296f0119b602d3d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OcclusionVoiceEffect
+  eventEmitter: {fileID: 0}
+  parameterName: Occlusion
+  clearValue: 0
+  occludedValue: 1
+  lerpSpeed: 12
