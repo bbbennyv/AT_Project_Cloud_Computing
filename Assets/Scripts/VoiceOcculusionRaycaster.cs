@@ -1,4 +1,5 @@
 using UnityEngine;
+using Fusion;
 
 public class VoiceOcculusionRaycaster : MonoBehaviour
 {
@@ -9,6 +10,8 @@ public class VoiceOcculusionRaycaster : MonoBehaviour
     [SerializeField] private LayerMask occlusionLayer;
     [SerializeField] private float checkInterval = 0.1f;
 
+
+    private NetworkObject networkObject;
     private float checkTimer;
 
     private void Awake()
@@ -21,10 +24,14 @@ public class VoiceOcculusionRaycaster : MonoBehaviour
                 ? listener.transform
                 : transform;
         }
+
+        networkObject = GetComponentInParent<NetworkObject>();
     }
 
     private void Update()
     {
+
+        if (networkObject != null && !networkObject.HasStateAuthority) return;
         checkTimer += Time.deltaTime;
 
         if (checkTimer < checkInterval)

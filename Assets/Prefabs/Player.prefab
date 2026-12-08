@@ -482,7 +482,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cff3ef9a414ae944296f0119b602d3d2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OcclusionVoiceEffect
-  eventEmitter: {fileID: 0}
   parameterName: Occlusion
   clearValue: 0
   occludedValue: 1
