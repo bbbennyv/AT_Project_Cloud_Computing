@@ -639,11 +639,11 @@ GameObject:
   m_Component:
   - component: {fileID: 1012620741}
   - component: {fileID: 1012620740}
-  - component: {fileID: 1012620739}
   - component: {fileID: 1012620743}
   - component: {fileID: 1012620742}
   - component: {fileID: 1012620744}
   - component: {fileID: 1012620745}
+  - component: {fileID: 1012620746}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -651,14 +651,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!81 &1012620739
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1012620738}
-  m_Enabled: 1
 --- !u!20 &1012620740
 Camera:
   m_ObjectHideFlags: 0
@@ -783,7 +775,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Fusion.Unity::Fusion.EnableOnSingleRunner
   PreferredRunner: 0
   Components:
-  - {fileID: 1012620739}
+  - {fileID: 0}
   _guid: 4a01aa16-df7e-4de2-
 --- !u!114 &1012620744
 MonoBehaviour:
@@ -816,6 +808,20 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   checkInterval: 0.1
+--- !u!114 &1012620746
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1012620738}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioListener
+  nonRigidbodyVelocity: 0
+  attenuationObject: {fileID: 0}
 --- !u!1 &1152882257
 GameObject:
   m_ObjectHideFlags: 0
