@@ -532,8 +532,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2abae9d4581b2434db719c02e51faf6c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TunnelEffect
-  echoDelay: 500
-  echoDecay: 0.8
-  echoWetMix: 1
-  reverbDecay: 5
-  reverbLevel: 1000
+  echoDelay: 250
+  echoDecay: 0.55
+  echoWetMix: 0.65
+  reverbDecay: 2.5
+  reverbLevel: 700
+  fadeDuration: 1.5
