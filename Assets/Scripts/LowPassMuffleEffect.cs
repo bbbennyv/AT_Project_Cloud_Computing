@@ -21,11 +21,9 @@ public class LowPassMuffleEffect : VoiceEffect
         lowPassFilter.cutoffFrequency = clearCutoff;
     }
 
-    public override void SetActive(bool active)
+    protected override void OnActivationChanged(bool active)
     {
-        targetCutoff = active
-            ? muffledCutoff
-            : clearCutoff;
+        targetCutoff = active ? muffledCutoff : clearCutoff;
     }
 
     private void Update()
@@ -36,8 +34,5 @@ public class LowPassMuffleEffect : VoiceEffect
             transitionSpeed * Time.deltaTime
         );
     }
-
-
-
 
 }

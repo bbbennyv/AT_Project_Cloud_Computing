@@ -24,7 +24,7 @@ public class VolumeEffect : VoiceEffect
         currentTarget = originalVolume;
     }
 
-    public override void SetActive(bool active)
+    protected override void OnActivationChanged(bool active)
     {
         currentTarget = active
             ? originalVolume * targetVolume

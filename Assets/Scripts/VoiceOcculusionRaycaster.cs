@@ -61,9 +61,9 @@ public class VoiceOcculusionRaycaster : MonoBehaviour
                 QueryTriggerInteraction.Ignore
             );
 
-            target.SetEffect<LowPassMuffleEffect>(blocked);
-            target.SetEffect<VolumeEffect>(blocked);
-            
+            target.SetEffect<LowPassMuffleEffect>(this, blocked);
+            target.SetEffect<VolumeEffect>(this, blocked);
+
         }
     }
 }

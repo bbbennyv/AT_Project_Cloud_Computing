@@ -826,6 +826,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1152882258}
   - component: {fileID: 1152882259}
+  - component: {fileID: 1152882260}
   m_Layer: 0
   m_Name: Trigger
   m_TagString: Tunnel
@@ -869,6 +870,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 25.316582, y: 5.8506856, z: 10.445356}
   m_Center: {x: 0.39716148, y: 2.8157742, z: 0.84676456}
+--- !u!114 &1152882260
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1152882257}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e49d9c519c23eb42bf2b0b96f3d59a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TunnelTrigger
 --- !u!1 &1563116664
 GameObject:
   m_ObjectHideFlags: 0

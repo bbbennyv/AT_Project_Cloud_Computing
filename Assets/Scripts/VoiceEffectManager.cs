@@ -14,6 +14,7 @@ public class VoiceEffectManager : MonoBehaviour
     private NetworkObject networkObject;
 
     public Transform VoicePoint => voicePoint;
+
     public bool IsLocalPlayer =>
         networkObject != null && networkObject.HasStateAuthority;
 
@@ -34,12 +35,13 @@ public class VoiceEffectManager : MonoBehaviour
         ActiveTargets.Remove(this);
     }
 
-    public void SetEffect<T>(bool active) where T : VoiceEffect
+    public void SetEffect<T>(object source, bool active)
+        where T : VoiceEffect
     {
         foreach (VoiceEffect effect in effects)
         {
             if (effect is T)
-                effect.SetActive(active);
+                effect.SetActive(source, active);
         }
     }
 }
